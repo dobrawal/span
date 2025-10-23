@@ -1,0 +1,39 @@
+#jeden
+{
+    color: pink;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#dwa
+{
+    color: rgb(94, 94, 192);
+    font-style: italic;
+    font-size: 20px;
+}
+
+#a
+{
+    color: maroon;
+    font-size: 10px;
+}
+
+#b
+{
+    color: rgb(30, 77, 30);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+}
+
+#c
+{
+    color: rgb(103, 129, 120);
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#d
+{
+    color: rgb(223, 86, 143);
+    font-size: 30px;
+}
